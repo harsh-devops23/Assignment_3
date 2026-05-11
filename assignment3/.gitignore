@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# C++ build artifacts
+task2_cpp/inventory_filter
+task2_cpp/inventory_filter.exe
+
+# Java compiled classes
+task3_java/logparser/*.class
